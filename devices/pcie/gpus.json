@@ -242,6 +242,16 @@
         "interface": "PCIe",
         "memory_size": "12Gi"
       },
+      "2705": {
+        "name": "rtx4070tis",
+        "interface": "PCIe",
+        "memory_size": "16Gi"
+      },
+      "2689": {
+        "name": "rtx4070tis",
+        "interface": "PCIe",
+        "memory_size": "16Gi"
+      },
       "2704": {
         "name": "rtx4080",
         "interface": "PCIe",
@@ -487,7 +497,6 @@
         "interface": "PCIe",
         "memory_size": "24Gi"
       }
-      
     }
   },
   "1002": {
